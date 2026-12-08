@@ -1,0 +1,55 @@
+{
+    "size": 100,
+    "small_size": 10,
+    "sizes": [
+        0,
+        1,
+        2,
+        10,
+        100
+    ],
+    "repeats": 5,
+    "seeds": [
+        42,
+        43
+    ],
+    "bad_numbers": [
+        null,
+        true,
+        false,
+        1.5,
+        "3",
+        [],
+        {}
+    ],
+    "bad_sizes": [
+        -1,
+        null,
+        true,
+        false,
+        1.5,
+        "3",
+        [],
+        {}
+    ],
+    "bad_positions": [
+        0,
+        -1,
+        10000,
+        null,
+        true,
+        false,
+        1.5,
+        "2"
+    ],
+    "bad_lists": [
+        null,
+        1,
+        "text",
+        {}
+    ],
+    "mixed_items": [
+        1,
+        "text"
+    ]
+}

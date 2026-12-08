@@ -1,0 +1,135 @@
+{
+    "description": "Вымышленные данные только для тестов. Это не настоящие замеры.",
+    "seed": 42,
+    "repeats": 2,
+    "results": [
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 10,
+            "repeat": 1,
+            "seconds": 0.002
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 10,
+            "repeat": 2,
+            "seconds": 0.004
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 10,
+            "repeat": 1,
+            "seconds": 0.001
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 10,
+            "repeat": 2,
+            "seconds": 0.003
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "sorted",
+            "size": 10,
+            "repeat": 1,
+            "seconds": 0.0002
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "sorted",
+            "size": 10,
+            "repeat": 2,
+            "seconds": 0.0004
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "sorted",
+            "size": 10,
+            "repeat": 1,
+            "seconds": 0.0004
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "sorted",
+            "size": 10,
+            "repeat": 2,
+            "seconds": 0.0006
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 20,
+            "repeat": 1,
+            "seconds": 0.006
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 20,
+            "repeat": 2,
+            "seconds": 0.01
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 20,
+            "repeat": 1,
+            "seconds": 0.007
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 20,
+            "repeat": 2,
+            "seconds": 0.009
+        }
+    ],
+    "expected": [
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 10,
+            "repeats": 2,
+            "average_seconds": 0.003
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 10,
+            "repeats": 2,
+            "average_seconds": 0.002
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "sorted",
+            "size": 10,
+            "repeats": 2,
+            "average_seconds": 0.0003
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "sorted",
+            "size": 10,
+            "repeats": 2,
+            "average_seconds": 0.0005
+        },
+        {
+            "algorithm": "insertion",
+            "data_type": "random",
+            "size": 20,
+            "repeats": 2,
+            "average_seconds": 0.008
+        },
+        {
+            "algorithm": "merge",
+            "data_type": "random",
+            "size": 20,
+            "repeats": 2,
+            "average_seconds": 0.008
+        }
+    ]
+}
